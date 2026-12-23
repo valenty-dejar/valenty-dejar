@@ -8,4 +8,4 @@
 
 I'm a **Security Analyst** with a background in software development.
 
-This is where I keep my **cybersecurity projects** Feel free to explore the repositories below 👇
+This is where I keep my **cybersecurity projects**. Feel free to explore the repositories below 👇
